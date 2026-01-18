@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanchit Pawar | Mechatronics Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/6dd4f2b298.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="image/logo.png" class="logo" alt="Sanchit Pawar Logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Mechatronics Engineering Undergraduate</p>
+                <h1>Hi, I'm <span>Sanchit Pawar</span><br><span class="location">From Mumbai, India</span></h1>
+                <p class="tagline">Robotics | Drones | Embedded Systems | CAD Design</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="image/user.png" alt="Sanchit Pawar">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I'm a passionate Mechatronics Engineering student at Terna Engineering College, Navi Mumbai, 
+                    specializing in robotics, drone technology, and embedded systems. With hands-on experience in 
+                    R&D internships and industrial training, I focus on bridging the gap between mechanical design 
+                    and intelligent control systems.</p>
+                    <p>My journey includes building hybrid VTOL drones, designing robotic arms, and developing 
+                    innovative solutions in automation and IoT. I'm driven by the challenge of creating functional 
+                    prototypes that solve real-world problems.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Programming</span><br>C, Python, Arduino IDE, ROS</li>
+                            <li><span>CAD & Design</span><br>Fusion 360, Gazebo, MoveIt, PCB Design</li>
+                            <li><span>Hardware</span><br>ESP32, Raspberry Pi, Teensy, Sensors & Actuators</li>
+                            <li><span>3D Printing</span><br>SLA and FDM rapid prototyping, Orca Slicer, Chitubox</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>June 2024 - July 2024</span><br>Technician Intern at Techno Plus - Built control panels using ARD technology</li>
+                            <li><span>R&D Intern</span><br>Scienotech Innovatics - Embedded systems and electronics product development</li>
+                            <li><span>Industrial Training</span><br>SMC Pneumatics - Pneumatic circuits and automation components</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2022 - 2026</span><br>B.E. in Mechatronics Engineering - Terna Engineering College (CGPA: 8.29)</li>
+                            <li><span>2022</span><br>H.S.C. (PCM) - Guru Nanak Khalsa College - 55%</li>
+                            <li><span>2020</span><br>S.S.C. - New English Secondary School - 81%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Section -->
+    <div id="skills">
+        <div class="container">
+            <h1 class="sub-title">Technical Expertise</h1>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Programming</h3>
+                    <p>C, Python, Arduino IDE, Visual Studio Code, ROS, MoveIt, WebSocket</p>
+                </div>
+                <div class="skill-category">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h3>Embedded Systems</h3>
+                    <p>ESP32, Raspberry Pi, Teensy, NodeMCU, Sensors & Actuators, Circuit Design</p>
+                </div>
+                <div class="skill-category">
+                    <i class="fa-solid fa-cube"></i>
+                    <h3>CAD & Simulation</h3>
+                    <p>Fusion 360, Gazebo, PCB Design, 3D Modeling, Structural Analysis</p>
+                </div>
+                <div class="skill-category">
+                    <i class="fa-solid fa-print"></i>
+                    <h3>Rapid Prototyping</h3>
+                    <p>SLA & FDM 3D Printing, Orca Slicer, Chitubox, Physical Prototyping</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Portfolio/CAD Models Section -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">CAD Models & Designs</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="image/image-1.png" alt="Jet Engine CAD Model">
+                    <div class="layer">
+                        <h3>Jet Engine Internal Design</h3>
+                        <p>Detailed CAD model showcasing the internal components and assembly of a jet engine</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="image/image-2.png" alt="PCB Design">
+                    <div class="layer">
+                        <h3>Flight Controller PCB</h3>
+                        <p>Custom PCB design for drone flight controller with SMD components</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="image/image-3.png" alt="IoT Design">
+                    <div class="layer">
+                        <h3>Smart Home IoT System</h3>
+                        <p>IoT-based home automation system design and architecture</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">View More Designs</a>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div id="projects">
+        <div class="container">
+            <h1 class="sub-title">Featured Projects</h1>
+            <div class="project-list">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-helicopter"></i>
+                    </div>
+                    <h2>Hybrid VTOL Drone</h2>
+                    <p>Designed and fabricated a hybrid vertical take-off and landing drone with custom test-bed. 
+                    Integrated BLDC motors, servos, and MPU6050 IMU with NodeMCU ESP32 for flight control.</p>
+                    <div class="project-tech">
+                        <span>ESP32</span>
+                        <span>BLDC Motors</span>
+                        <span>IMU</span>
+                        <span>CAD</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h2>Robotic Arm Simulation</h2>
+                    <p>Designed a complete robotic arm in Fusion 360 and simulated it in Gazebo using ROS. 
+                    Implemented trajectory planning and control using MoveIt libraries.</p>
+                    <div class="project-tech">
+                        <span>ROS</span>
+                        <span>Gazebo</span>
+                        <span>MoveIt</span>
+                        <span>Fusion 360</span>
+                    </div>
+                    <a href="https://github.com/Sanchit-792/robotic_arm_description" target="_blank" class="project-link">
+                        View on GitHub <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-car"></i>
+                    </div>
+                    <h2>Line Following Robot</h2>
+                    <p>Developed an autonomous line-following robot from scratch. Designed custom PCB, 
+                    soldered components, and implemented control logic for precise navigation.</p>
+                    <div class="project-tech">
+                        <span>PCB Design</span>
+                        <span>Arduino</span>
+                        <span>Sensors</span>
+                        <span>Control Systems</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Let's Connect</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i> sanchitpawar792@gmail.com</p>
+                    <p><i class="fa-solid fa-square-phone"></i> +91-9321979384</p>
+                    <div class="social-icons">
+                        <a href="https://github.com/Sanchit-792" target="_blank" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sanchit-pawar-461751341" target="_blank" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@Ikshana.TechTales" target="_blank" title="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://www.instagram.com/sanchit__pawar/" target="_blank" title="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                    <a href="image/Sanchit_Pawar_Resume.pdf" download class="btn btn2">Download Resume</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn btn2">Send Message</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Sanchit Pawar. Made with <i class="fa-regular fa-heart"></i> and passion for innovation</p>
+        </div>
+    </div>
+
+    <script>
+        // Tab switching functionality
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+        // Mobile menu functionality
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+
+        // Form submission
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbyTQkwjtBecsnhx_clnmsaNw0dEbkfU5mRJAQTvBxhO0Is5f8-O2YnhTne8JDs0nOQa/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+                .then(response => {
+                    msg.innerHTML = "Message sent successfully!"
+                    setTimeout(function(){
+                        msg.innerHTML = ""
+                    }, 5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    closemenu();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
